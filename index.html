@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DevOps Demo</title>
+</head>
+<body>
+  <h1>Welcome to NGINX App</h1>
+  <h2>Environment: <span id="env"></span></h2>
+
+  <script>
+    document.getElementById("env").innerText =
+      (window.ENV || "UNKNOWN");
+  </script>
+</body>
+</html>
