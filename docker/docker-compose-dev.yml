@@ -3,4 +3,4 @@ services:
   nginx:
     image: nginx-app
     ports:
-      - "8081:80"
+      - "8089:80"
